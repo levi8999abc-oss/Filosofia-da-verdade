@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>reflexões — Livro de Reflexões</title>
+  <style>
+    :root {
+      --bg-color: #121214;
+      --card-bg: #1c1c1f;
+      --text-main: #e1e1e6;
+      --text-muted: #a8a8b3;
+      --accent: #d4af37;
+      --border: #29292e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'Georgia', serif;
+      line-height: 1.8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      max-width: 650px;
+      margin: 40px 0 30px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      color: var(--accent);
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-family: sans-serif;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    main {
+      width: 100%;
+      max-width: 650px;
+      flex: 1;
+    }
+
+    .chapter {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 35px 30px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease;
+    }
+
+    .chapter:hover {
+      border-color: #3e3e45;
+    }
+
+    .chapter-number {
+      font-family: sans-serif;
+      font-size: 0.75rem;
+      font-weight: bold;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .chapter h2 {
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+      color: #ffffff;
+    }
+
+    .chapter blockquote {
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--text-main);
+      border-left: 3px solid var(--accent);
+      padding-left: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      font-family: sans-serif;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 500px) {
+      header h1 { font-size: 1.8rem; }
+      .chapter { padding: 25px 20px; }
+      .chapter blockquote { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Filosofia da verdade</h1>
+    <p>Reflexões Originais</p>
+  </header>
+
+  <main>
+    <!-- CAPÍTULO 1 -->
+    <article class="chapter">
+      <span class="chapter-number">Capítulo I</span>
+      <h2>A Voz e a Verdade</h2>
+      <blockquote>
+        "Se você só sabe falar e isso incomoda os outros, mas tem informações importantes a dizer, não se importe com quem está ao redor; importe-se apenas com quem quer ouvir."
+      </blockquote>
+    </article>
+
+    <!-- CAPÍTULO 2 -->
+    <article class="chapter">
+      <span class="chapter-number">Capítulo II</span>
+      <h2>A Prisão da Mentira</h2>
+      <blockquote>
+        "Se você estivesse preso em uma mentira, o que faria? Teria duas opções: continuar nela — e até defendê-la quando alguém descobrisse a verdade, porque foi assim que te acostumaram — ou sair em busca da verdade."
+      </blockquote>
+    </article>
+
+    <!-- CAPÍTULO 3 -->
+    <article class="chapter">
+      <span class="chapter-number">Capítulo III</span>
+      <h2>O Discurso e a Realidade</h2>
+      <blockquote>
+        "Se o governo diz que a divisão é igual para todos, por que a pobreza e a miséria continuam existindo?"
+      </blockquote>
+    </article>
+
+    <!-- CAPÍTULO 4 -->
+    <article class="chapter">
+      <span class="chapter-number">Capítulo IV</span>
+      <h2>O Preço da Bondade</h2>
+      <blockquote>
+        "Se temos comida, se temos água, beneficiamos o próximo e, ainda assim, haverá gente para reclamar e se aproveitar das nossas bondades."
+      </blockquote>
+    </article>
+  </main>
+
+  <footer>
+    <p>Escrito por Levi • Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
